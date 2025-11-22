@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Car Showroom</h1>
+
+<div class="container">
+    <div class="box">
+        <h2>Add Product</h2>
+        <input id="p-name" placeholder="Product Name">
+        <input id="p-price" placeholder="Price" type="number">
+        <input id="p-img" placeholder="Image URL">
+        <button id="add-product">Add Product</button>
+    </div>
+
+    <div class="box">
+        <h2>Products</h2>
+        <div id="product-list"></div>
+    </div>
+
+    <div class="box">
+        <h2>Clients</h2>
+        <div id="client-list"></div>
+    </div>
+</div>
+
+<div id="modal-overlay" class="modal-overlay hidden"></div>
+
+<div id="buy-modal" class="modal hidden">
+    <div class="modal-content">
+        <h3>Buy Product</h3>
+        <p id="buy-product-name"></p>
+        <input id="buyer-name" placeholder="Your Name">
+        <input id="buyer-card" placeholder="Card Number">
+        <input id="buyer-address" placeholder="Address">
+        <button id="confirm-buy">Confirm Purchase</button>
+        <button class="close-modal">Cancel</button>
+    </div>
+</div>
+
+<div id="update-modal" class="modal hidden">
+    <div class="modal-content">
+        <h3>Update Product</h3>
+        <input id="update-name" placeholder="Product Name">
+        <input id="update-price" placeholder="Price" type="number">
+        <input id="update-img" placeholder="Image URL">
+        <button id="confirm-update">Save Changes</button>
+        <button class="close-modal">Cancel</button>
+    </div>
+</div>
+
+<div id="delete-modal" class="modal hidden">
+    <div class="modal-content">
+        <h3>Delete Product</h3>
+        <p>Are you sure you want to delete this?</p>
+        <button id="confirm-delete">Delete</button>
+        <button class="close-modal">Cancel</button>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/underscore.js/1.13.6/underscore-min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/backbone.js/1.4.1/backbone-min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
